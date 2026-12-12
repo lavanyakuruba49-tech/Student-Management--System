@@ -11,7 +11,9 @@ The Student Management System is a beginner-friendly project developed to manage
 
 ## Technologies Used
 - Java
-- [Add your database or other technologies here]
+- ArrayList
+- Scanner
+- Object-Oriented Programming (OOP)
 
 ## Objective
 To simplify student record management and reduce manual work.
